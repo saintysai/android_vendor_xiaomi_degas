@@ -121,7 +121,6 @@ on boot
     chown system system /sys/class/touch/touch_dev/touch_thp_ic_cmd_data
     chmod 0664 /sys/class/touch/touch_dev/touch_thp_ic_cmd_data
     wait /dev/kmsg
-    start touch-kmsg-init-sh
 on charger
     write /sys/class/touch/touch_dev/touch_doze_analysis 6
 
@@ -132,12 +131,6 @@ service touchfeature-service /odm/bin/hw/vendor.xiaomi.hw.touchfeature-service
     group system system input
     capabilities SYS_NICE
     ioprio rt 4
-
-service toucheventcheck /odm/bin/toucheventcheck
-    class main
-    user root
-    group system
-    oneshot
 
 service panel-info-sh /system/vendor/bin/sh /odm/etc/init.panel_info.sh
     class core

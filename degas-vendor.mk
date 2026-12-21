@@ -665,8 +665,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/degas/proprietary/odm/etc/init/vendor.xiaomi.hardware.mlipay-miteeservice.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.xiaomi.hardware.mlipay-miteeservice.rc \
     vendor/xiaomi/degas/proprietary/odm/etc/init/vendor.xiaomi.hw.touchfeature-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.xiaomi.hw.touchfeature-service.rc \
     vendor/xiaomi/degas/proprietary/odm/etc/init/vendor.xiaomi.sensor.citsensorservice.aidl.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.xiaomi.sensor.citsensorservice.aidl.rc \
-    vendor/xiaomi/degas/proprietary/odm/etc/libnfc-nci.conf:$(TARGET_COPY_OUT_ODM)/etc/libnfc-nci.conf \
-    vendor/xiaomi/degas/proprietary/odm/etc/libnfc-nxp.conf:$(TARGET_COPY_OUT_ODM)/etc/libnfc-nxp.conf \
     vendor/xiaomi/degas/proprietary/odm/etc/n12a_36_02_0b_dsc_cmd_pq.xml:$(TARGET_COPY_OUT_ODM)/etc/n12a_36_02_0b_dsc_cmd_pq.xml \
     vendor/xiaomi/degas/proprietary/odm/etc/n12a_42_02_0a_dsc_cmd_pq.xml:$(TARGET_COPY_OUT_ODM)/etc/n12a_42_02_0a_dsc_cmd_pq.xml \
     vendor/xiaomi/degas/proprietary/odm/etc/sensors/lightSensorCali.json:$(TARGET_COPY_OUT_ODM)/etc/sensors/lightSensorCali.json \
@@ -710,8 +708,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/degas/proprietary/odm/firmware/goodix_firmware_degas.bin:$(TARGET_COPY_OUT_ODM)/firmware/goodix_firmware_degas.bin \
     vendor/xiaomi/degas/proprietary/odm/firmware/goodix_test_limits_255.csv:$(TARGET_COPY_OUT_ODM)/firmware/goodix_test_limits_255.csv \
     vendor/xiaomi/degas/proprietary/odm/firmware/water_check.tflite:$(TARGET_COPY_OUT_ODM)/firmware/water_check.tflite \
-    vendor/xiaomi/degas/proprietary/odm/lib64/temp/mt6897/libmtkcam.atmseventmgr.so:$(TARGET_COPY_OUT_ODM)/lib64/temp/mt6897/libmtkcam.atmseventmgr.so \
-    vendor/xiaomi/degas/proprietary/odm/lib64/temp/mt6897/libmtkcam_metadata.so:$(TARGET_COPY_OUT_ODM)/lib64/temp/mt6897/libmtkcam_metadata.so \
     vendor/xiaomi/degas/proprietary/system/etc/public.libraries-mtk.txt:$(TARGET_COPY_OUT_SYSTEM)/etc/public.libraries-mtk.txt \
     vendor/xiaomi/degas/proprietary/system_ext/etc/init/init.vtservice.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.vtservice.rc \
     vendor/xiaomi/degas/proprietary/system_ext/etc/sysconfig/com.mediatek.ims.config.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/com.mediatek.ims.config.xml \
@@ -915,9 +911,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/degas/proprietary/vendor/etc/camera/af_saliency.dla:$(TARGET_COPY_OUT_VENDOR)/etc/camera/af_saliency.dla \
     vendor/xiaomi/degas/proprietary/vendor/etc/camera/af_track_backbone.dla:$(TARGET_COPY_OUT_VENDOR)/etc/camera/af_track_backbone.dla \
     vendor/xiaomi/degas/proprietary/vendor/etc/camera/af_track_head.dla:$(TARGET_COPY_OUT_VENDOR)/etc/camera/af_track_head.dla \
-    vendor/xiaomi/degas/proprietary/vendor/etc/camera/beauty/libTrueSight.so:$(TARGET_COPY_OUT_VENDOR)/etc/camera/beauty/libTrueSight.so \
     vendor/xiaomi/degas/proprietary/vendor/etc/camera/bokehParams.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/bokehParams.json \
-    vendor/xiaomi/degas/proprietary/vendor/etc/camera/ldc/libwa_widelens_undistort.so:$(TARGET_COPY_OUT_VENDOR)/etc/camera/ldc/libwa_widelens_undistort.so \
     vendor/xiaomi/degas/proprietary/vendor/etc/camera/mimotion_c1b.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/mimotion_c1b.bin \
     vendor/xiaomi/degas/proprietary/vendor/etc/camera/mimotion_c1w.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/mimotion_c1w.bin \
     vendor/xiaomi/degas/proprietary/vendor/etc/camera/mimotion_f3b.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/mimotion_f3b.bin \
@@ -931,7 +925,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/degas/proprietary/vendor/etc/camera/mt6989/gma_custom.txt:$(TARGET_COPY_OUT_VENDOR)/etc/camera/mt6989/gma_custom.txt \
     vendor/xiaomi/degas/proprietary/vendor/etc/ecc_list.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list.xml \
     vendor/xiaomi/degas/proprietary/vendor/etc/ecc_list_preference.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_preference.xml \
-    vendor/xiaomi/degas/proprietary/vendor/etc/elliptic_sensor.xml:$(TARGET_COPY_OUT_VENDOR)/etc/elliptic_sensor.xml \
     vendor/xiaomi/degas/proprietary/vendor/etc/genshin.dla:$(TARGET_COPY_OUT_VENDOR)/etc/genshin.dla \
     vendor/xiaomi/degas/proprietary/vendor/etc/gnss/agps_profiles_conf2.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/agps_profiles_conf2.xml \
     vendor/xiaomi/degas/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_1and1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_1and1.xml \
@@ -984,8 +977,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/degas/proprietary/vendor/etc/init/init.thermal_core.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.thermal_core.rc \
     vendor/xiaomi/degas/proprietary/vendor/etc/init/init.vtservice_aidl.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vtservice_aidl.rc \
     vendor/xiaomi/degas/proprietary/vendor/etc/init/init.wlan_drv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.wlan_drv.rc \
-    vendor/xiaomi/degas/proprietary/vendor/etc/init/miface.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/miface.rc \
-    vendor/xiaomi/degas/proprietary/vendor/etc/init/miface_start_with_system_boot.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/miface_start_with_system_boot.rc \
     vendor/xiaomi/degas/proprietary/vendor/etc/init/miteelog.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/miteelog.rc \
     vendor/xiaomi/degas/proprietary/vendor/etc/init/mtk_agpsd_p.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtk_agpsd_p.rc \
     vendor/xiaomi/degas/proprietary/vendor/etc/init/mtk_lbs_service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtk_lbs_service.rc \
@@ -1004,7 +995,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/degas/proprietary/vendor/etc/mpe.conf:$(TARGET_COPY_OUT_VENDOR)/etc/mpe.conf \
     vendor/xiaomi/degas/proprietary/vendor/etc/mtk_platform_codecs_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mtk_platform_codecs_config.xml \
     vendor/xiaomi/degas/proprietary/vendor/etc/nnapi_powerhal.json:$(TARGET_COPY_OUT_VENDOR)/etc/nnapi_powerhal.json \
-    vendor/xiaomi/degas/proprietary/vendor/etc/permissions/android.hardware.biometrics.face.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.biometrics.face.xml \
     vendor/xiaomi/degas/proprietary/vendor/etc/permissions/android.hardware.identity_credential.mitee.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.identity_credential.mitee.xml \
     vendor/xiaomi/degas/proprietary/vendor/etc/permissions/camera_extensions.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/camera_extensions.xml \
     vendor/xiaomi/degas/proprietary/vendor/etc/pq_flag.xml:$(TARGET_COPY_OUT_VENDOR)/etc/pq_flag.xml \
@@ -1152,786 +1142,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/degas/proprietary/vendor/firmware/st_fts_L11.ftb:$(TARGET_COPY_OUT_VENDOR)/firmware/st_fts_L11.ftb \
     vendor/xiaomi/degas/proprietary/vendor/firmware/st_fts_L11a.ftb:$(TARGET_COPY_OUT_VENDOR)/firmware/st_fts_L11a.ftb \
     vendor/xiaomi/degas/proprietary/vendor/firmware/txpowerctrl.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/txpowerctrl.cfg \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/0_click_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/0_click_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/101_offlineCountdown_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/101_offlineCountdown_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/102_sceneBombInjury_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/102_sceneBombInjury_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/103_sceneBomb_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/103_sceneBomb_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/104_doorOpen_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/104_doorOpen_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/106_sceneStep_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/106_sceneStep_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/107_crawl_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/107_crawl_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/108_scopeOn_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/108_scopeOn_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/109_scopeOff_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/109_scopeOff_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/10_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/10_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/110_magazineQuick_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/110_magazineQuick_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/111_grenade_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/111_grenade_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/112_sceneGetshot_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/112_sceneGetshot_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/113_grenadeExplosion_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/113_grenadeExplosion_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/114_punch_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/114_punch_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/115_pan_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/115_pan_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/116_bandage_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/116_bandage_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/118_sceneJump_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/118_sceneJump_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/119_vehiclePlane_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/119_vehiclePlane_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/11_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/11_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/120_sceneOpenparachute_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/120_sceneOpenparachute_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/121_sceneCloseparachute_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/121_sceneCloseparachute_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/122_vehicleCollision_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/122_vehicleCollision_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/123_vehicleBuggy_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/123_vehicleBuggy_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/124_vehicleDacia_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/124_vehicleDacia_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/125_vehicleMoto_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/125_vehicleMoto_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/126_firearmsAkm_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/126_firearmsAkm_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/127_firearmsM16a4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/127_firearmsM16a4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/128_firearmsAwm_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/128_firearmsAwm_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/12_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/12_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/130_firearmsMini14_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/130_firearmsMini14_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/131_firearmsVss_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/131_firearmsVss_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/132_firearmsQbz_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/132_firearmsQbz_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/133_firearmsUmp9_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/133_firearmsUmp9_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/134_firearmsDp28_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/134_firearmsDp28_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/135_firearmsS1897_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/135_firearmsS1897_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/137_firearmsP18c_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/137_firearmsP18c_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/13_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/13_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/140_cfmKillOne_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/140_cfmKillOne_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/141_cfmHeadshot_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/141_cfmHeadshot_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/142_cfmMultiKill_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/142_cfmMultiKill_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/143_cfmKillOneStrong_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/143_cfmKillOneStrong_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/144_cfmHeadshotStrong_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/144_cfmHeadshotStrong_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/145_cfmMultiKillStrong_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/145_cfmMultiKillStrong_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/146_cfmWeaponGrenadeExplode_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/146_cfmWeaponGrenadeExplode_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/147_cfmWeaponGrenadeKillOne_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/147_cfmWeaponGrenadeKillOne_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/148_cfmImpactFleshNormal_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/148_cfmImpactFleshNormal_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/149_cfmWeaponC4Installed_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/149_cfmWeaponC4Installed_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/14_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/14_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/150_cfmHeroAppear_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/150_cfmHeroAppear_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/151_cfmUIRewardOpenBox_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/151_cfmUIRewardOpenBox_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/152_cfmUIRewardTask_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/152_cfmUIRewardTask_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/153_cfmWeaponBLTShoot_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/153_cfmWeaponBLTShoot_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/154_Atlantis_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/154_Atlantis_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/155_DigitalUniverse_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/155_DigitalUniverse_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/156_Reveries_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/156_Reveries_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/157_fodMotionTriang_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/157_fodMotionTriang_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/158_fodMotionFlare_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/158_fodMotionFlare_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/159_fodMotionRipple_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/159_fodMotionRipple_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/15_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/15_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/160_fodMotionSpiral_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/160_fodMotionSpiral_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/161_gameboxLaunch_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/161_gameboxLaunch_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/162_GestureBackPull_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/162_GestureBackPull_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/163_GestureBackRelease_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/163_GestureBackRelease_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/164_alert_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/164_alert_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/165_feedbackNegativeLight_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/165_feedbackNegativeLight_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/166_feedbackNeutral_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/166_feedbackNeutral_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/167_feedbackPositive_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/167_feedbackPositive_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/168_fingerprintRecord_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/168_fingerprintRecord_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/169_lockdown_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/169_lockdown_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/16_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/16_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/170_slidingDamping_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/170_slidingDamping_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/171_todoAlldone_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/171_todoAlldone_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/172_uninstallAnimationIcon_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/172_uninstallAnimationIcon_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/173_signalButtonHighlight_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/173_signalButtonHighlight_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/174_signalButtonNegative_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/174_signalButtonNegative_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/175_signalButton_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/175_signalButton_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/176_signalClockHigh_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/176_signalClockHigh_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/177_signalClock_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/177_signalClock_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/178_signalClockUnit_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/178_signalClockUnit_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/179_signalInputbox_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/179_signalInputbox_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/17_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/17_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/180_signalKeyHigh_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/180_signalKeyHigh_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/181_signalKeyUnit_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/181_signalKeyUnit_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/182_signalListHighlight_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/182_signalListHighlight_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/183_signalList_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/183_signalList_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/184_signalPicker_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/184_signalPicker_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/185_signalPopup_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/185_signalPopup_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/186_signalSeekbar_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/186_signalSeekbar_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/187_signalSwitch_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/187_signalSwitch_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/188_signalTab_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/188_signalTab_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/189_signalText_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/189_signalText_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/18_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/18_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/190_signalTransitionLight_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/190_signalTransitionLight_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/191_signalTransition_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/191_signalTransition_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/192_hapticsVideo_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/192_hapticsVideo_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/19_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/19_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/1_doubelClick_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/1_doubelClick_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/201_BoundaryBounce_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/201_BoundaryBounce_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/202_BoundaryBottom_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/202_BoundaryBottom_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/203_BoundaryTop_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/203_BoundaryTop_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/204_SlideTag_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/204_SlideTag_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/205_SuperPositive_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/205_SuperPositive_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/206_Positive_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/206_Positive_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/207_Negative_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/207_Negative_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/208_Mute_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/208_Mute_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/209_ScreenLock_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/209_ScreenLock_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/20_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/20_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/210_FingerprintUnlock_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/210_FingerprintUnlock_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/211_Charge_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/211_Charge_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/212_NotificationCleanup_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/212_NotificationCleanup_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/213_ProcessCleanup_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/213_ProcessCleanup_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/214_APPUninstallation_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/214_APPUninstallation_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/215_GameBoxStartup_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/215_GameBoxStartup_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/216_EdittingMode_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/216_EdittingMode_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/217_CameraShutter_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/217_CameraShutter_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/23_Candy_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/23_Candy_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/24_Carousel_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/24_Carousel_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/25_Celesta_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/25_Celesta_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/26_Childhood_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/26_Childhood_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/27_Country_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/27_Country_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/28_Cowboy_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/28_Cowboy_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/2_tick_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/2_tick_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/30_Fairyland_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/30_Fairyland_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/31_Fantasy_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/31_Fantasy_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/32_FieldTrip_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/32_FieldTrip_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/33_Glee_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/33_Glee_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/35_IceLatte_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/35_IceLatte_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/36_KungFu_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/36_KungFu_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/38_Lollipop_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/38_Lollipop_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/39_MiMix2_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/39_MiMix2_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/3_thud_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/3_thud_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/40_Mi_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/40_Mi_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/41_MiHouse_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/41_MiHouse_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/42_MiJazz_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/42_MiJazz_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/43_MiRemix_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/43_MiRemix_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/44_MountainSpring_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/44_MountainSpring_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/45_Orange_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/45_Orange_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/46_WindChime_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/46_WindChime_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/47_SpaceAge_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/47_SpaceAge_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/48_ToyRobot_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/48_ToyRobot_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/49_Vigor_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/49_Vigor_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/4_pop_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/4_pop_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/50_Bottle_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/50_Bottle_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/51_Bubble_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/51_Bubble_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/521_AcousticGuitar_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/521_AcousticGuitar_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/52_Bullfrog_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/52_Bullfrog_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/53_Burst_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/53_Burst_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/54_Chirp_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/54_Chirp_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/55_Clank_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/55_Clank_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/56_Crystal_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/56_Crystal_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/57_FadeIn_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/57_FadeIn_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/58_FadeOut_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/58_FadeOut_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/59_Flute_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/59_Flute_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/5_heavyClick_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/5_heavyClick_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/60_Fresh_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/60_Fresh_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/61_Frog_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/61_Frog_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/62_Guitar_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/62_Guitar_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/63_Harp_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/63_Harp_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/64_IncomingMessage_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/64_IncomingMessage_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/65_MessageSent_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/65_MessageSent_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/66_Moment_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/66_Moment_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/67_NotificationXylophone_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/67_NotificationXylophone_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/68_Potion_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/68_Potion_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/69_Radar_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/69_Radar_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/6_ringTone1_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/6_ringTone1_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/70_Spring_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/70_Spring_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/71_Swoosh_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/71_Swoosh_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/72_GestureUpSlide_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/72_GestureUpSlide_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/73_fodMotionPlanet_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/73_fodMotionPlanet_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/74_ChargeWire_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/74_ChargeWire_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/75_ChargeWireless_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/75_ChargeWireless_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/76_UnlockFailed_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/76_UnlockFailed_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/77_fodMotion1_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/77_fodMotion1_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/78_fodMotion2_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/78_fodMotion2_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/79_fodMotion3_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/79_fodMotion3_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/7_ringTone2_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/7_ringTone2_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/80_fodMotion4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/80_fodMotion4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/81_fodMotionAurora_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/81_fodMotionAurora_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/82_FaceIDWrong2_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/82_FaceIDWrong2_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/83_uninstallAnimation_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/83_uninstallAnimation_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/84_uninstallDialog_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/84_uninstallDialog_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/85_screenshot_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/85_screenshot_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/86_lockscreenCameraEntry_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/86_lockscreenCameraEntry_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/87_launcherEdit_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/87_launcherEdit_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/88_launcherIconSelection_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/88_launcherIconSelection_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/8_ringTone3_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/8_ringTone3_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/90_taskCleanAll_Rtp.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/90_taskCleanAll_Rtp.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/91_newIconFolder_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/91_newIconFolder_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/92_notificationRemove_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/92_notificationRemove_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/93_notificationCleanall_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/93_notificationCleanall_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/96_nfcCard_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/96_nfcCard_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/98_nfcCardSlow_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/98_nfcCardSlow_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/99_POCO_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/99_POCO_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_168/9_ringTone4_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_168/9_ringTone4_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/0_click_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/0_click_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/101_offlineCountdown_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/101_offlineCountdown_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/102_sceneBombInjury_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/102_sceneBombInjury_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/103_sceneBomb_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/103_sceneBomb_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/104_doorOpen_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/104_doorOpen_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/106_sceneStep_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/106_sceneStep_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/107_crawl_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/107_crawl_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/108_scopeOn_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/108_scopeOn_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/109_scopeOff_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/109_scopeOff_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/10_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/10_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/110_magazineQuick_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/110_magazineQuick_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/111_grenade_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/111_grenade_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/112_sceneGetshot_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/112_sceneGetshot_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/113_grenadeExplosion_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/113_grenadeExplosion_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/114_punch_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/114_punch_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/115_pan_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/115_pan_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/116_bandage_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/116_bandage_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/118_sceneJump_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/118_sceneJump_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/119_vehiclePlane_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/119_vehiclePlane_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/11_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/11_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/120_sceneOpenparachute_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/120_sceneOpenparachute_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/121_sceneCloseparachute_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/121_sceneCloseparachute_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/122_vehicleCollision_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/122_vehicleCollision_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/123_vehicleBuggy_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/123_vehicleBuggy_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/124_vehicleDacia_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/124_vehicleDacia_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/125_vehicleMoto_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/125_vehicleMoto_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/126_firearmsAkm_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/126_firearmsAkm_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/127_firearmsM16a4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/127_firearmsM16a4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/128_firearmsAwm_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/128_firearmsAwm_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/12_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/12_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/130_firearmsMini14_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/130_firearmsMini14_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/131_firearmsVss_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/131_firearmsVss_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/132_firearmsQbz_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/132_firearmsQbz_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/133_firearmsUmp9_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/133_firearmsUmp9_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/134_firearmsDp28_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/134_firearmsDp28_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/135_firearmsS1897_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/135_firearmsS1897_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/137_firearmsP18c_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/137_firearmsP18c_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/13_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/13_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/140_cfmKillOne_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/140_cfmKillOne_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/141_cfmHeadshot_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/141_cfmHeadshot_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/142_cfmMultiKill_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/142_cfmMultiKill_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/143_cfmKillOneStrong_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/143_cfmKillOneStrong_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/144_cfmHeadshotStrong_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/144_cfmHeadshotStrong_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/145_cfmMultiKillStrong_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/145_cfmMultiKillStrong_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/146_cfmWeaponGrenadeExplode_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/146_cfmWeaponGrenadeExplode_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/147_cfmWeaponGrenadeKillOne_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/147_cfmWeaponGrenadeKillOne_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/148_cfmImpactFleshNormal_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/148_cfmImpactFleshNormal_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/149_cfmWeaponC4Installed_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/149_cfmWeaponC4Installed_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/14_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/14_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/150_cfmHeroAppear_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/150_cfmHeroAppear_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/151_cfmUIRewardOpenBox_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/151_cfmUIRewardOpenBox_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/152_cfmUIRewardTask_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/152_cfmUIRewardTask_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/153_cfmWeaponBLTShoot_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/153_cfmWeaponBLTShoot_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/154_Atlantis_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/154_Atlantis_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/155_DigitalUniverse_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/155_DigitalUniverse_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/156_Reveries_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/156_Reveries_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/157_fodMotionTriang_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/157_fodMotionTriang_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/158_fodMotionFlare_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/158_fodMotionFlare_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/159_fodMotionRipple_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/159_fodMotionRipple_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/15_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/15_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/160_fodMotionSpiral_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/160_fodMotionSpiral_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/161_gameboxLaunch_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/161_gameboxLaunch_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/162_GestureBackPull_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/162_GestureBackPull_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/163_GestureBackRelease_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/163_GestureBackRelease_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/164_alert_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/164_alert_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/165_feedbackNegativeLight_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/165_feedbackNegativeLight_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/166_feedbackNeutral_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/166_feedbackNeutral_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/167_feedbackPositive_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/167_feedbackPositive_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/168_fingerprintRecord_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/168_fingerprintRecord_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/169_lockdown_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/169_lockdown_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/16_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/16_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/170_slidingDamping_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/170_slidingDamping_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/171_todoAlldone_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/171_todoAlldone_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/172_uninstallAnimationIcon_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/172_uninstallAnimationIcon_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/173_signalButtonHighlight_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/173_signalButtonHighlight_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/174_signalButtonNegative_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/174_signalButtonNegative_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/175_signalButton_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/175_signalButton_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/176_signalClockHigh_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/176_signalClockHigh_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/177_signalClock_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/177_signalClock_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/178_signalClockUnit_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/178_signalClockUnit_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/179_signalInputbox_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/179_signalInputbox_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/17_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/17_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/180_signalKeyHigh_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/180_signalKeyHigh_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/181_signalKeyUnit_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/181_signalKeyUnit_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/182_signalListHighlight_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/182_signalListHighlight_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/183_signalList_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/183_signalList_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/184_signalPicker_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/184_signalPicker_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/185_signalPopup_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/185_signalPopup_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/186_signalSeekbar_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/186_signalSeekbar_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/187_signalSwitch_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/187_signalSwitch_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/188_signalTab_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/188_signalTab_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/189_signalText_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/189_signalText_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/18_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/18_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/190_signalTransitionLight_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/190_signalTransitionLight_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/191_signalTransition_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/191_signalTransition_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/192_hapticsVideo_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/192_hapticsVideo_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/19_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/19_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/1_doubelClick_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/1_doubelClick_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/201_BoundaryBounce_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/201_BoundaryBounce_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/202_BoundaryBottom_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/202_BoundaryBottom_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/203_BoundaryTop_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/203_BoundaryTop_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/204_SlideTag_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/204_SlideTag_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/205_SuperPositive_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/205_SuperPositive_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/206_Positive_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/206_Positive_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/207_Negative_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/207_Negative_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/208_Mute_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/208_Mute_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/209_ScreenLock_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/209_ScreenLock_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/20_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/20_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/210_FingerprintUnlock_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/210_FingerprintUnlock_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/211_Charge_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/211_Charge_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/212_NotificationCleanup_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/212_NotificationCleanup_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/213_ProcessCleanup_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/213_ProcessCleanup_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/214_APPUninstallation_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/214_APPUninstallation_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/215_GameBoxStartup_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/215_GameBoxStartup_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/216_EdittingMode_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/216_EdittingMode_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/217_CameraShutter_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/217_CameraShutter_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/23_Candy_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/23_Candy_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/24_Carousel_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/24_Carousel_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/25_Celesta_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/25_Celesta_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/26_Childhood_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/26_Childhood_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/27_Country_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/27_Country_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/28_Cowboy_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/28_Cowboy_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/2_tick_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/2_tick_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/30_Fairyland_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/30_Fairyland_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/31_Fantasy_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/31_Fantasy_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/32_FieldTrip_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/32_FieldTrip_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/33_Glee_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/33_Glee_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/35_IceLatte_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/35_IceLatte_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/36_KungFu_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/36_KungFu_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/38_Lollipop_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/38_Lollipop_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/39_MiMix2_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/39_MiMix2_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/3_thud_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/3_thud_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/40_Mi_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/40_Mi_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/41_MiHouse_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/41_MiHouse_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/42_MiJazz_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/42_MiJazz_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/43_MiRemix_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/43_MiRemix_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/44_MountainSpring_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/44_MountainSpring_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/45_Orange_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/45_Orange_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/46_WindChime_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/46_WindChime_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/47_SpaceAge_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/47_SpaceAge_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/48_ToyRobot_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/48_ToyRobot_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/49_Vigor_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/49_Vigor_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/4_pop_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/4_pop_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/50_Bottle_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/50_Bottle_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/51_Bubble_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/51_Bubble_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/521_AcousticGuitar_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/521_AcousticGuitar_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/52_Bullfrog_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/52_Bullfrog_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/53_Burst_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/53_Burst_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/54_Chirp_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/54_Chirp_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/55_Clank_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/55_Clank_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/56_Crystal_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/56_Crystal_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/57_FadeIn_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/57_FadeIn_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/58_FadeOut_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/58_FadeOut_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/59_Flute_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/59_Flute_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/5_heavyClick_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/5_heavyClick_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/60_Fresh_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/60_Fresh_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/61_Frog_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/61_Frog_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/62_Guitar_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/62_Guitar_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/63_Harp_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/63_Harp_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/64_IncomingMessage_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/64_IncomingMessage_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/65_MessageSent_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/65_MessageSent_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/66_Moment_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/66_Moment_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/67_NotificationXylophone_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/67_NotificationXylophone_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/68_Potion_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/68_Potion_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/69_Radar_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/69_Radar_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/6_ringTone1_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/6_ringTone1_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/70_Spring_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/70_Spring_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/71_Swoosh_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/71_Swoosh_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/72_GestureUpSlide_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/72_GestureUpSlide_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/73_fodMotionPlanet_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/73_fodMotionPlanet_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/74_ChargeWire_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/74_ChargeWire_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/75_ChargeWireless_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/75_ChargeWireless_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/76_UnlockFailed_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/76_UnlockFailed_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/77_fodMotion1_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/77_fodMotion1_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/78_fodMotion2_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/78_fodMotion2_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/79_fodMotion3_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/79_fodMotion3_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/7_ringTone2_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/7_ringTone2_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/80_fodMotion4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/80_fodMotion4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/81_fodMotionAurora_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/81_fodMotionAurora_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/82_FaceIDWrong2_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/82_FaceIDWrong2_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/83_uninstallAnimation_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/83_uninstallAnimation_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/84_uninstallDialog_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/84_uninstallDialog_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/85_screenshot_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/85_screenshot_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/86_lockscreenCameraEntry_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/86_lockscreenCameraEntry_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/87_launcherEdit_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/87_launcherEdit_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/88_launcherIconSelection_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/88_launcherIconSelection_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/8_ringTone3_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/8_ringTone3_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/90_taskCleanAll_Rtp.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/90_taskCleanAll_Rtp.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/91_newIconFolder_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/91_newIconFolder_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/92_notificationRemove_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/92_notificationRemove_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/93_notificationCleanall_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/93_notificationCleanall_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/96_nfcCard_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/96_nfcCard_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/98_nfcCardSlow_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/98_nfcCardSlow_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/99_POCO_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/99_POCO_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_170/9_ringTone4_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_170/9_ringTone4_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/0_click_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/0_click_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/101_offlineCountdown_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/101_offlineCountdown_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/102_sceneBombInjury_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/102_sceneBombInjury_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/103_sceneBomb_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/103_sceneBomb_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/104_doorOpen_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/104_doorOpen_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/106_sceneStep_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/106_sceneStep_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/107_crawl_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/107_crawl_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/108_scopeOn_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/108_scopeOn_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/109_scopeOff_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/109_scopeOff_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/10_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/10_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/110_magazineQuick_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/110_magazineQuick_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/111_grenade_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/111_grenade_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/112_sceneGetshot_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/112_sceneGetshot_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/113_grenadeExplosion_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/113_grenadeExplosion_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/114_punch_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/114_punch_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/115_pan_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/115_pan_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/116_bandage_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/116_bandage_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/118_sceneJump_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/118_sceneJump_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/119_vehiclePlane_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/119_vehiclePlane_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/11_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/11_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/120_sceneOpenparachute_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/120_sceneOpenparachute_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/121_sceneCloseparachute_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/121_sceneCloseparachute_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/122_vehicleCollision_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/122_vehicleCollision_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/123_vehicleBuggy_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/123_vehicleBuggy_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/124_vehicleDacia_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/124_vehicleDacia_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/125_vehicleMoto_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/125_vehicleMoto_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/126_firearmsAkm_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/126_firearmsAkm_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/127_firearmsM16a4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/127_firearmsM16a4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/128_firearmsAwm_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/128_firearmsAwm_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/12_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/12_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/130_firearmsMini14_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/130_firearmsMini14_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/131_firearmsVss_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/131_firearmsVss_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/132_firearmsQbz_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/132_firearmsQbz_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/133_firearmsUmp9_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/133_firearmsUmp9_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/134_firearmsDp28_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/134_firearmsDp28_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/135_firearmsS1897_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/135_firearmsS1897_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/137_firearmsP18c_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/137_firearmsP18c_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/13_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/13_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/140_cfmKillOne_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/140_cfmKillOne_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/141_cfmHeadshot_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/141_cfmHeadshot_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/142_cfmMultiKill_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/142_cfmMultiKill_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/143_cfmKillOneStrong_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/143_cfmKillOneStrong_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/144_cfmHeadshotStrong_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/144_cfmHeadshotStrong_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/145_cfmMultiKillStrong_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/145_cfmMultiKillStrong_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/146_cfmWeaponGrenadeExplode_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/146_cfmWeaponGrenadeExplode_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/147_cfmWeaponGrenadeKillOne_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/147_cfmWeaponGrenadeKillOne_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/148_cfmImpactFleshNormal_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/148_cfmImpactFleshNormal_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/149_cfmWeaponC4Installed_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/149_cfmWeaponC4Installed_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/14_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/14_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/150_cfmHeroAppear_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/150_cfmHeroAppear_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/151_cfmUIRewardOpenBox_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/151_cfmUIRewardOpenBox_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/152_cfmUIRewardTask_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/152_cfmUIRewardTask_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/153_cfmWeaponBLTShoot_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/153_cfmWeaponBLTShoot_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/154_Atlantis_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/154_Atlantis_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/155_DigitalUniverse_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/155_DigitalUniverse_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/156_Reveries_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/156_Reveries_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/157_fodMotionTriang_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/157_fodMotionTriang_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/158_fodMotionFlare_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/158_fodMotionFlare_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/159_fodMotionRipple_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/159_fodMotionRipple_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/15_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/15_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/160_fodMotionSpiral_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/160_fodMotionSpiral_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/161_gameboxLaunch_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/161_gameboxLaunch_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/162_GestureBackPull_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/162_GestureBackPull_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/163_GestureBackRelease_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/163_GestureBackRelease_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/164_alert_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/164_alert_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/165_feedbackNegativeLight_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/165_feedbackNegativeLight_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/166_feedbackNeutral_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/166_feedbackNeutral_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/167_feedbackPositive_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/167_feedbackPositive_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/168_fingerprintRecord_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/168_fingerprintRecord_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/169_lockdown_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/169_lockdown_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/16_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/16_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/170_slidingDamping_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/170_slidingDamping_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/171_todoAlldone_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/171_todoAlldone_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/172_uninstallAnimationIcon_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/172_uninstallAnimationIcon_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/173_signalButtonHighlight_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/173_signalButtonHighlight_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/174_signalButtonNegative_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/174_signalButtonNegative_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/175_signalButton_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/175_signalButton_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/176_signalClockHigh_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/176_signalClockHigh_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/177_signalClock_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/177_signalClock_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/178_signalClockUnit_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/178_signalClockUnit_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/179_signalInputbox_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/179_signalInputbox_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/17_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/17_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/180_signalKeyHigh_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/180_signalKeyHigh_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/181_signalKeyUnit_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/181_signalKeyUnit_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/182_signalListHighlight_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/182_signalListHighlight_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/183_signalList_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/183_signalList_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/184_signalPicker_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/184_signalPicker_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/185_signalPopup_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/185_signalPopup_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/186_signalSeekbar_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/186_signalSeekbar_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/187_signalSwitch_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/187_signalSwitch_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/188_signalTab_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/188_signalTab_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/189_signalText_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/189_signalText_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/18_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/18_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/190_signalTransitionLight_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/190_signalTransitionLight_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/191_signalTransition_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/191_signalTransition_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/192_hapticsVideo_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/192_hapticsVideo_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/19_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/19_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/1_doubelClick_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/1_doubelClick_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/201_BoundaryBounce_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/201_BoundaryBounce_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/202_BoundaryBottom_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/202_BoundaryBottom_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/203_BoundaryTop_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/203_BoundaryTop_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/204_SlideTag_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/204_SlideTag_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/205_SuperPositive_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/205_SuperPositive_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/206_Positive_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/206_Positive_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/207_Negative_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/207_Negative_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/208_Mute_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/208_Mute_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/209_ScreenLock_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/209_ScreenLock_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/20_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/20_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/210_FingerprintUnlock_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/210_FingerprintUnlock_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/211_Charge_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/211_Charge_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/212_NotificationCleanup_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/212_NotificationCleanup_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/213_ProcessCleanup_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/213_ProcessCleanup_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/214_APPUninstallation_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/214_APPUninstallation_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/215_GameBoxStartup_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/215_GameBoxStartup_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/216_EdittingMode_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/216_EdittingMode_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/217_CameraShutter_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/217_CameraShutter_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/23_Candy_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/23_Candy_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/24_Carousel_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/24_Carousel_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/25_Celesta_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/25_Celesta_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/26_Childhood_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/26_Childhood_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/27_Country_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/27_Country_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/28_Cowboy_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/28_Cowboy_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/2_tick_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/2_tick_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/30_Fairyland_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/30_Fairyland_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/31_Fantasy_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/31_Fantasy_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/32_FieldTrip_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/32_FieldTrip_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/33_Glee_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/33_Glee_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/35_IceLatte_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/35_IceLatte_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/36_KungFu_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/36_KungFu_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/38_Lollipop_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/38_Lollipop_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/39_MiMix2_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/39_MiMix2_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/3_thud_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/3_thud_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/40_Mi_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/40_Mi_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/41_MiHouse_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/41_MiHouse_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/42_MiJazz_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/42_MiJazz_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/43_MiRemix_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/43_MiRemix_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/44_MountainSpring_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/44_MountainSpring_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/45_Orange_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/45_Orange_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/46_WindChime_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/46_WindChime_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/47_SpaceAge_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/47_SpaceAge_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/48_ToyRobot_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/48_ToyRobot_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/49_Vigor_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/49_Vigor_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/4_pop_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/4_pop_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/50_Bottle_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/50_Bottle_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/51_Bubble_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/51_Bubble_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/521_AcousticGuitar_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/521_AcousticGuitar_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/52_Bullfrog_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/52_Bullfrog_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/53_Burst_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/53_Burst_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/54_Chirp_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/54_Chirp_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/55_Clank_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/55_Clank_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/56_Crystal_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/56_Crystal_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/57_FadeIn_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/57_FadeIn_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/58_FadeOut_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/58_FadeOut_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/59_Flute_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/59_Flute_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/5_heavyClick_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/5_heavyClick_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/60_Fresh_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/60_Fresh_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/61_Frog_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/61_Frog_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/62_Guitar_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/62_Guitar_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/63_Harp_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/63_Harp_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/64_IncomingMessage_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/64_IncomingMessage_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/65_MessageSent_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/65_MessageSent_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/66_Moment_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/66_Moment_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/67_NotificationXylophone_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/67_NotificationXylophone_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/68_Potion_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/68_Potion_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/69_Radar_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/69_Radar_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/6_ringTone1_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/6_ringTone1_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/70_Spring_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/70_Spring_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/71_Swoosh_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/71_Swoosh_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/72_GestureUpSlide_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/72_GestureUpSlide_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/73_fodMotionPlanet_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/73_fodMotionPlanet_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/74_ChargeWire_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/74_ChargeWire_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/75_ChargeWireless_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/75_ChargeWireless_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/76_UnlockFailed_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/76_UnlockFailed_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/77_fodMotion1_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/77_fodMotion1_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/78_fodMotion2_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/78_fodMotion2_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/79_fodMotion3_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/79_fodMotion3_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/7_ringTone2_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/7_ringTone2_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/80_fodMotion4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/80_fodMotion4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/81_fodMotionAurora_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/81_fodMotionAurora_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/82_FaceIDWrong2_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/82_FaceIDWrong2_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/83_uninstallAnimation_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/83_uninstallAnimation_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/84_uninstallDialog_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/84_uninstallDialog_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/85_screenshot_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/85_screenshot_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/86_lockscreenCameraEntry_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/86_lockscreenCameraEntry_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/87_launcherEdit_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/87_launcherEdit_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/88_launcherIconSelection_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/88_launcherIconSelection_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/8_ringTone3_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/8_ringTone3_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/90_taskCleanAll_Rtp.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/90_taskCleanAll_Rtp.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/91_newIconFolder_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/91_newIconFolder_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/92_notificationRemove_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/92_notificationRemove_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/93_notificationCleanall_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/93_notificationCleanall_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/96_nfcCard_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/96_nfcCard_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/98_nfcCardSlow_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/98_nfcCardSlow_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/99_POCO_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/99_POCO_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_172/9_ringTone4_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_172/9_ringTone4_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/0_click_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/0_click_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/101_offlineCountdown_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/101_offlineCountdown_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/102_sceneBombInjury_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/102_sceneBombInjury_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/103_sceneBomb_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/103_sceneBomb_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/104_doorOpen_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/104_doorOpen_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/106_sceneStep_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/106_sceneStep_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/107_crawl_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/107_crawl_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/108_scopeOn_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/108_scopeOn_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/109_scopeOff_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/109_scopeOff_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/10_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/10_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/110_magazineQuick_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/110_magazineQuick_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/111_grenade_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/111_grenade_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/112_sceneGetshot_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/112_sceneGetshot_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/113_grenadeExplosion_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/113_grenadeExplosion_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/114_punch_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/114_punch_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/115_pan_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/115_pan_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/116_bandage_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/116_bandage_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/118_sceneJump_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/118_sceneJump_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/119_vehiclePlane_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/119_vehiclePlane_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/11_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/11_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/120_sceneOpenparachute_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/120_sceneOpenparachute_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/121_sceneCloseparachute_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/121_sceneCloseparachute_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/122_vehicleCollision_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/122_vehicleCollision_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/123_vehicleBuggy_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/123_vehicleBuggy_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/124_vehicleDacia_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/124_vehicleDacia_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/125_vehicleMoto_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/125_vehicleMoto_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/126_firearmsAkm_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/126_firearmsAkm_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/127_firearmsM16a4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/127_firearmsM16a4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/128_firearmsAwm_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/128_firearmsAwm_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/12_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/12_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/130_firearmsMini14_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/130_firearmsMini14_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/131_firearmsVss_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/131_firearmsVss_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/132_firearmsQbz_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/132_firearmsQbz_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/133_firearmsUmp9_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/133_firearmsUmp9_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/134_firearmsDp28_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/134_firearmsDp28_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/135_firearmsS1897_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/135_firearmsS1897_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/137_firearmsP18c_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/137_firearmsP18c_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/13_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/13_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/140_cfmKillOne_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/140_cfmKillOne_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/141_cfmHeadshot_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/141_cfmHeadshot_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/142_cfmMultiKill_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/142_cfmMultiKill_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/143_cfmKillOneStrong_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/143_cfmKillOneStrong_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/144_cfmHeadshotStrong_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/144_cfmHeadshotStrong_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/145_cfmMultiKillStrong_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/145_cfmMultiKillStrong_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/146_cfmWeaponGrenadeExplode_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/146_cfmWeaponGrenadeExplode_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/147_cfmWeaponGrenadeKillOne_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/147_cfmWeaponGrenadeKillOne_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/148_cfmImpactFleshNormal_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/148_cfmImpactFleshNormal_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/149_cfmWeaponC4Installed_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/149_cfmWeaponC4Installed_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/14_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/14_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/150_cfmHeroAppear_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/150_cfmHeroAppear_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/151_cfmUIRewardOpenBox_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/151_cfmUIRewardOpenBox_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/152_cfmUIRewardTask_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/152_cfmUIRewardTask_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/153_cfmWeaponBLTShoot_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/153_cfmWeaponBLTShoot_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/154_Atlantis_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/154_Atlantis_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/155_DigitalUniverse_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/155_DigitalUniverse_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/156_Reveries_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/156_Reveries_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/157_fodMotionTriang_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/157_fodMotionTriang_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/158_fodMotionFlare_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/158_fodMotionFlare_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/159_fodMotionRipple_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/159_fodMotionRipple_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/15_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/15_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/160_fodMotionSpiral_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/160_fodMotionSpiral_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/161_gameboxLaunch_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/161_gameboxLaunch_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/162_GestureBackPull_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/162_GestureBackPull_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/163_GestureBackRelease_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/163_GestureBackRelease_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/164_alert_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/164_alert_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/165_feedbackNegativeLight_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/165_feedbackNegativeLight_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/166_feedbackNeutral_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/166_feedbackNeutral_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/167_feedbackPositive_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/167_feedbackPositive_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/168_fingerprintRecord_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/168_fingerprintRecord_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/169_lockdown_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/169_lockdown_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/16_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/16_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/170_slidingDamping_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/170_slidingDamping_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/171_todoAlldone_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/171_todoAlldone_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/172_uninstallAnimationIcon_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/172_uninstallAnimationIcon_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/173_signalButtonHighlight_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/173_signalButtonHighlight_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/174_signalButtonNegative_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/174_signalButtonNegative_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/175_signalButton_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/175_signalButton_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/176_signalClockHigh_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/176_signalClockHigh_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/177_signalClock_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/177_signalClock_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/178_signalClockUnit_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/178_signalClockUnit_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/179_signalInputbox_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/179_signalInputbox_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/17_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/17_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/180_signalKeyHigh_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/180_signalKeyHigh_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/181_signalKeyUnit_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/181_signalKeyUnit_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/182_signalListHighlight_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/182_signalListHighlight_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/183_signalList_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/183_signalList_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/184_signalPicker_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/184_signalPicker_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/185_signalPopup_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/185_signalPopup_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/186_signalSeekbar_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/186_signalSeekbar_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/187_signalSwitch_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/187_signalSwitch_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/188_signalTab_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/188_signalTab_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/189_signalText_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/189_signalText_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/18_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/18_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/190_signalTransitionLight_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/190_signalTransitionLight_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/191_signalTransition_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/191_signalTransition_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/192_hapticsVideo_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/192_hapticsVideo_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/19_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/19_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/1_doubelClick_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/1_doubelClick_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/201_BoundaryBounce_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/201_BoundaryBounce_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/202_BoundaryBottom_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/202_BoundaryBottom_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/203_BoundaryTop_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/203_BoundaryTop_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/204_SlideTag_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/204_SlideTag_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/205_SuperPositive_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/205_SuperPositive_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/206_Positive_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/206_Positive_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/207_Negative_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/207_Negative_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/208_Mute_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/208_Mute_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/209_ScreenLock_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/209_ScreenLock_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/20_ringTone4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/20_ringTone4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/210_FingerprintUnlock_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/210_FingerprintUnlock_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/211_Charge_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/211_Charge_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/212_NotificationCleanup_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/212_NotificationCleanup_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/213_ProcessCleanup_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/213_ProcessCleanup_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/214_APPUninstallation_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/214_APPUninstallation_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/215_GameBoxStartup_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/215_GameBoxStartup_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/216_EdittingMode_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/216_EdittingMode_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/217_CameraShutter_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/217_CameraShutter_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/23_Candy_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/23_Candy_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/24_Carousel_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/24_Carousel_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/25_Celesta_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/25_Celesta_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/26_Childhood_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/26_Childhood_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/27_Country_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/27_Country_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/28_Cowboy_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/28_Cowboy_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/2_tick_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/2_tick_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/30_Fairyland_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/30_Fairyland_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/31_Fantasy_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/31_Fantasy_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/32_FieldTrip_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/32_FieldTrip_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/33_Glee_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/33_Glee_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/35_IceLatte_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/35_IceLatte_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/36_KungFu_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/36_KungFu_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/38_Lollipop_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/38_Lollipop_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/39_MiMix2_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/39_MiMix2_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/3_thud_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/3_thud_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/40_Mi_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/40_Mi_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/41_MiHouse_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/41_MiHouse_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/42_MiJazz_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/42_MiJazz_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/43_MiRemix_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/43_MiRemix_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/44_MountainSpring_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/44_MountainSpring_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/45_Orange_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/45_Orange_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/46_WindChime_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/46_WindChime_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/47_SpaceAge_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/47_SpaceAge_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/48_ToyRobot_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/48_ToyRobot_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/49_Vigor_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/49_Vigor_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/4_pop_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/4_pop_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/50_Bottle_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/50_Bottle_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/51_Bubble_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/51_Bubble_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/521_AcousticGuitar_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/521_AcousticGuitar_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/52_Bullfrog_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/52_Bullfrog_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/53_Burst_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/53_Burst_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/54_Chirp_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/54_Chirp_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/55_Clank_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/55_Clank_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/56_Crystal_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/56_Crystal_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/57_FadeIn_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/57_FadeIn_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/58_FadeOut_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/58_FadeOut_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/59_Flute_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/59_Flute_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/5_heavyClick_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/5_heavyClick_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/60_Fresh_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/60_Fresh_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/61_Frog_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/61_Frog_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/62_Guitar_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/62_Guitar_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/63_Harp_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/63_Harp_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/64_IncomingMessage_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/64_IncomingMessage_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/65_MessageSent_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/65_MessageSent_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/66_Moment_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/66_Moment_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/67_NotificationXylophone_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/67_NotificationXylophone_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/68_Potion_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/68_Potion_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/69_Radar_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/69_Radar_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/6_ringTone1_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/6_ringTone1_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/70_Spring_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/70_Spring_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/71_Swoosh_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/71_Swoosh_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/72_GestureUpSlide_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/72_GestureUpSlide_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/73_fodMotionPlanet_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/73_fodMotionPlanet_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/74_ChargeWire_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/74_ChargeWire_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/75_ChargeWireless_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/75_ChargeWireless_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/76_UnlockFailed_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/76_UnlockFailed_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/77_fodMotion1_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/77_fodMotion1_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/78_fodMotion2_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/78_fodMotion2_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/79_fodMotion3_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/79_fodMotion3_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/7_ringTone2_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/7_ringTone2_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/80_fodMotion4_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/80_fodMotion4_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/81_fodMotionAurora_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/81_fodMotionAurora_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/82_FaceIDWrong2_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/82_FaceIDWrong2_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/83_uninstallAnimation_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/83_uninstallAnimation_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/84_uninstallDialog_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/84_uninstallDialog_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/85_screenshot_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/85_screenshot_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/86_lockscreenCameraEntry_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/86_lockscreenCameraEntry_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/87_launcherEdit_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/87_launcherEdit_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/88_launcherIconSelection_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/88_launcherIconSelection_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/8_ringTone3_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/8_ringTone3_P_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/90_taskCleanAll_Rtp.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/90_taskCleanAll_Rtp.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/91_newIconFolder_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/91_newIconFolder_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/92_notificationRemove_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/92_notificationRemove_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/93_notificationCleanall_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/93_notificationCleanall_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/96_nfcCard_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/96_nfcCard_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/98_nfcCardSlow_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/98_nfcCardSlow_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/99_POCO_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/99_POCO_RTP.bin \
-    vendor/xiaomi/degas/proprietary/vendor/firmware/vib_173/9_ringTone4_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vib_173/9_ringTone4_P_RTP.bin \
     vendor/xiaomi/degas/proprietary/vendor/firmware/wifi.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi.cfg \
     vendor/xiaomi/degas/proprietary/vendor/libnfc-nxp_RF.conf:$(TARGET_COPY_OUT_VENDOR)/libnfc-nxp_RF.conf \
     vendor/xiaomi/degas/proprietary/vendor/mitee/ta/123af5d1-d6f5-cc54-f78fa19030b2e76a.ta:$(TARGET_COPY_OUT_VENDOR)/mitee/ta/123af5d1-d6f5-cc54-f78fa19030b2e76a.ta \
@@ -1975,7 +1185,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.pq_aidl-impl \
     vulkan.mali \
     mtkgeofence.default \
-    sensors.elliptic@2.0 \
     sensors.mediatek.V2.0 \
     sound_trigger.primary.default \
     vendor.mediatek.hardware.audio-impl \
@@ -2042,6 +1251,7 @@ PRODUCT_PACKAGES += \
     libaudiotoolkit_vendor \
     libaurisysdemo \
     libawinicsmartpaparse \
+    libbase-v34 \
     libbessound_hd_mtk_vendor \
     libblisrc32_vendor \
     libbluetooth_mtk \
@@ -2059,7 +1269,6 @@ PRODUCT_PACKAGES += \
     libcamalgo.utility \
     libcamalgo.vsdofUtil \
     libcamalgo.warp \
-    libcamera2ndk_vendor-v34 \
     libcameraloadcalibrationfiles \
     libcameraopt-vendor \
     libcameraplatforminfoxiaomi \
@@ -2162,7 +1371,6 @@ PRODUCT_PACKAGES += \
     libmicamera_aidl_utils \
     libmicamera_hal_core \
     libmicamjson \
-    libmiface \
     libmigpese@2.0 \
     libmipc \
     libmiphone_capture_bokeh_mono \
@@ -2292,7 +1500,6 @@ PRODUCT_PACKAGES += \
     libvow_ap_test_trip_nn \
     libvow_comp_test \
     libvpu \
-    libwifi-hal-mtk \
     libwpfa \
     libwvkeybox \
     libxlog \
@@ -2677,6 +1884,7 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.apuware.utils-V1-ndk-vendor \
     vendor.mediatek.hardware.apuware.utils@2.0-vendor \
     vendor.mediatek.hardware.audio@8.1 \
+    vendor.mediatek.hardware.bluetooth.audio-V1-ndk-vendor \
     vendor.mediatek.hardware.camera.aovservice-V3-ndk \
     vendor.mediatek.hardware.camera.atms-V1-ndk \
     vendor.mediatek.hardware.camera.bgservice-V1-ndk \
@@ -2750,7 +1958,6 @@ PRODUCT_PACKAGES += \
     xiaomi.system.hypsys.common-V1-ndk \
     vendor.mediatek.hardware.mbrain-V2-ndk \
     vendor.mediatek.hardware.pq_aidl-V7-ndk \
-    vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk \
     libapu_mdw_ext.mtk \
     libapuwareapusys.mtk \
     libapuwareapusys_v2.mtk \
@@ -2975,17 +2182,21 @@ PRODUCT_PACKAGES += \
     libwa_widelens_undistort \
     libcom.xiaomi.hwadapter.decoupleutil \
     libcom.xiaomi.hwadapter.postprocinterface \
+    libmtkcam.atmseventmgr-odm-temp \
+    libmtkcam_metadata-odm-temp \
     com.google.android.widevine.nonupdatable \
     ImsService \
     MtkGbaService \
     MtkTelephonyAssist \
+    androidx.camera.extensions.impl.xiaomi \
     mediatek-ims-base \
     mediatek-ims-common \
+    mediatek-ims-extension-plugin \
     mediatek-telecom-common \
     mediatek-telephony-base \
     mediatek-telephony-common \
-    androidx.camera.extensions.impl.xiaomi \
-    mediatek-ims-extension-plugin \
+    libTrueSight.so \
+    libwa_widelens_undistort.so \
     android.hardware.gatekeeper-service.mitee.xml \
     android.hardware.identity@5.0-service.mitee.xml \
     android.hardware.neuralnetworks-shim-service-mtk.xml \
@@ -3026,7 +2237,6 @@ PRODUCT_PACKAGES += \
     android.hardware.neuralnetworks-shim-service-mtk \
     android.hardware.secure_element@1.2-service-mediatek \
     android.hardware.security.keymint@3.0-service.mitee \
-    mifaced \
     android.hardware.graphics.allocator-V2-service-mediatek.mt6897 \
     camerahalserver \
     mtkfusionrild \
@@ -3055,8 +2265,7 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hw.touchfeature-service \
     vendor.xiaomi.sensor.citsensorservice.aidl \
     mlipayd_mitee \
-    mtd_mitee \
-    toucheventcheck
+    mtd_mitee
 
 PRODUCT_PACKAGES += \
     odm_bin_crossbuild_DataSet_SQLiteModule_db_ae_ParameterDB_ae_db \
@@ -3477,4 +2686,16 @@ PRODUCT_PACKAGES += \
     vendor_lib64_mtk000_mipi_raw_IdxMgr_so \
     vendor_lib64_mtk000_mipi_raw_tuning_so
 
-PRODUCT_PACKAGES += vendor.mediatek.hardware.bluetooth.audio-V1-ndk-vendor
+ifeq ($(TARGET_PROVIDES_FACE_UNLOCK_HAL),true)
+
+PRODUCT_COPY_FILES += \
+    vendor/xiaomi/degas/proprietary/vendor/etc/init/miface.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/miface.rc \
+    vendor/xiaomi/degas/proprietary/vendor/etc/init/miface_start_with_system_boot.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/miface_start_with_system_boot.rc \
+    vendor/xiaomi/degas/proprietary/vendor/etc/permissions/android.hardware.biometrics.face.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.biometrics.face.xml
+
+PRODUCT_PACKAGES += \
+    libcamera2ndk_vendor-v34 \
+    libmiface \
+    mifaced
+
+endif

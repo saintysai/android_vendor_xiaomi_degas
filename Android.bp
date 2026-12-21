@@ -155,7 +155,7 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "liblog",
                 "libutils",
-                "libui",
+                "libui-v34",
                 "libcom.xiaomi.metadatautils",
                 "libcom.xiaomi.debug",
                 "libmicamera_hal_core",
@@ -931,38 +931,6 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libcutils",
                 "libhardware",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "sensors.elliptic@2.0",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/sensors.elliptic@2.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "libbase",
-                "liblog",
-                "libutils",
-                "libnotifyaudiohal",
-                "android.hardware.sensors@2.0",
-                "android.hardware.sensors@2.0-ScopedWakelock",
                 "libc++",
                 "libc",
                 "libm",
@@ -1901,6 +1869,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libaaa_afassist_V2.so",
             ],
             shared_libs: [
+                "libc++_shared",
                 "libdl",
                 "liblog",
                 "libSQLiteModule_VER_ALL",
@@ -1910,7 +1879,6 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "64",
-    check_elf_files: false,
     prefer: true,
     soc_specific: true,
 }
@@ -1927,6 +1895,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libaaa_afassistctrl.so",
             ],
             shared_libs: [
+                "libc++_shared",
                 "libdl",
                 "liblog",
                 "libaaa_afassist_V2",
@@ -1937,7 +1906,6 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "64",
-    check_elf_files: false,
     prefer: true,
     soc_specific: true,
 }
@@ -2894,6 +2862,31 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libbase-v34",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libbase-v34.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libbessound_hd_mtk_vendor",
     owner: "xiaomi",
     strip: {
@@ -3359,44 +3352,6 @@ cc_prebuilt_library_shared {
                 "libcamalgo.utility",
                 "libutils",
                 "libbinder",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libcamera2ndk_vendor-v34",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libcamera2ndk_vendor-v34.so",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "libfmq",
-                "libhidlbase",
-                "libhardware",
-                "libnativewindow",
-                "liblog",
-                "libutils",
-                "libstagefright_foundation",
-                "libcutils",
-                "libcamera_metadata",
-                "libmediandk",
-                "android.frameworks.cameraservice.common-V1-ndk",
-                "android.frameworks.cameraservice.device-V1-ndk",
-                "android.frameworks.cameraservice.service-V1-ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -6144,7 +6099,6 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "64",
-    check_elf_files: false,
     prefer: true,
     soc_specific: true,
 }
@@ -6705,48 +6659,6 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "liblog",
                 "libmtkcam_ulog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libmiface",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libmiface.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "libbinder_ndk",
-                "libcamera2ndk_vendor-v34",
-                "libcutils",
-                "libdmabufheap",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "liblog",
-                "libmediandk",
-                "libnativewindow",
-                "libstagefright_foundation",
-                "libui",
-                "libutils",
-                "libutilscallstack",
-                "android.hardware.biometrics.common-V3-ndk",
-                "android.hardware.biometrics.face-V3-ndk",
-                "libteecli",
                 "libc++",
                 "libc",
                 "libm",
@@ -10409,35 +10321,6 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libcutils",
                 "libapusys",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libwifi-hal-mtk",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libwifi-hal-mtk.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "libcutils",
-                "liblog",
-                "libnl",
-                "libutils",
                 "libc++",
                 "libc",
                 "libm",
@@ -23931,6 +23814,33 @@ cc_prebuilt_library_shared {
     soc_specific: true,
 }
 
+cc_prebuilt_library_shared {
+    name: "vendor.mediatek.hardware.bluetooth.audio-V1-ndk-vendor",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.mediatek.hardware.bluetooth.audio-V1-ndk-vendor.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "android.hardware.common-V2-ndk",
+                "android.hardware.common.fmq-V1-ndk",
+                "android.hardware.audio.common-V2-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
 
 cc_prebuilt_library_shared {
     name: "vendor.mediatek.hardware.camera.aovservice-V3-ndk",
@@ -24839,7 +24749,6 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-
 
 cc_prebuilt_library_shared {
     name: "vendor.mediatek.hardware.neuropilot.agent-V1-ndk",
@@ -25918,7 +25827,6 @@ cc_prebuilt_library_shared {
     soc_specific: true,
 }
 
-
 cc_prebuilt_library_shared {
     name: "vendor.mediatek.hardware.mbrain-V2-ndk",
     owner: "xiaomi",
@@ -25985,43 +25893,6 @@ cc_prebuilt_library_shared {
                 "libbinder_ndk",
                 "android.hardware.common-V2-ndk",
                 "android.hardware.graphics.common-V6-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    system_ext_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/system_ext/lib/vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk.so",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/system_ext/lib64/vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk.so",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -27806,7 +27677,7 @@ cc_prebuilt_library_shared {
                 "proprietary/system_ext/lib64/libsink-mtk.so",
             ],
             shared_libs: [
-                "libaudioclient_shim",
+                "libaudiotrack_degas_shim",
                 "libbinder",
                 "libcutils",
                 "libgui",
@@ -30515,7 +30386,6 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "64",
-    check_elf_files: false,
     prefer: true,
     device_specific: true,
 }
@@ -30609,7 +30479,6 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "64",
-    check_elf_files: false,
     prefer: true,
     device_specific: true,
 }
@@ -32972,7 +32841,6 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "64",
-    check_elf_files: false,
     prefer: true,
     device_specific: true,
 }
@@ -33053,6 +32921,68 @@ cc_prebuilt_library_shared {
     device_specific: true,
 }
 
+cc_prebuilt_library_shared {
+    name: "libmtkcam.atmseventmgr-odm-temp",
+    stem: "libmtkcam.atmseventmgr",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/temp/mt6897/libmtkcam.atmseventmgr.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "temp/mt6897",
+    prefer: true,
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libmtkcam_metadata-odm-temp",
+    stem: "libmtkcam_metadata",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/temp/mt6897/libmtkcam_metadata.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libmtkcam_ulog",
+                "libutils",
+                "libmtkcam.debugwrapper",
+                "libcutils",
+                "libmtkcam_stdutils",
+                "libmtkcam_custom.metadata",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "temp/mt6897",
+    prefer: true,
+    device_specific: true,
+}
+
 prebuilt_apex {
     name: "com.google.android.widevine.nonupdatable",
     owner: "xiaomi",
@@ -33098,46 +33028,6 @@ android_app_import {
 }
 
 dex_import {
-    name: "mediatek-ims-base",
-    owner: "xiaomi",
-    jars: [
-        "proprietary/system/framework/mediatek-ims-base.jar",
-    ],
-}
-
-dex_import {
-    name: "mediatek-ims-common",
-    owner: "xiaomi",
-    jars: [
-        "proprietary/system/framework/mediatek-ims-common.jar",
-    ],
-}
-
-dex_import {
-    name: "mediatek-telecom-common",
-    owner: "xiaomi",
-    jars: [
-        "proprietary/system/framework/mediatek-telecom-common.jar",
-    ],
-}
-
-dex_import {
-    name: "mediatek-telephony-base",
-    owner: "xiaomi",
-    jars: [
-        "proprietary/system/framework/mediatek-telephony-base.jar",
-    ],
-}
-
-dex_import {
-    name: "mediatek-telephony-common",
-    owner: "xiaomi",
-    jars: [
-        "proprietary/system/framework/mediatek-telephony-common.jar",
-    ],
-}
-
-dex_import {
     name: "androidx.camera.extensions.impl.xiaomi",
     owner: "xiaomi",
     jars: [
@@ -33147,12 +33037,75 @@ dex_import {
 }
 
 dex_import {
+    name: "mediatek-ims-base",
+    owner: "xiaomi",
+    jars: [
+        "proprietary/system_ext/framework/mediatek-ims-base.jar",
+    ],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "mediatek-ims-common",
+    owner: "xiaomi",
+    jars: [
+        "proprietary/system_ext/framework/mediatek-ims-common.jar",
+    ],
+    system_ext_specific: true,
+}
+
+dex_import {
     name: "mediatek-ims-extension-plugin",
     owner: "xiaomi",
     jars: [
         "proprietary/system_ext/framework/mediatek-ims-extension-plugin.jar",
     ],
     system_ext_specific: true,
+}
+
+dex_import {
+    name: "mediatek-telecom-common",
+    owner: "xiaomi",
+    jars: [
+        "proprietary/system_ext/framework/mediatek-telecom-common.jar",
+    ],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "mediatek-telephony-base",
+    owner: "xiaomi",
+    jars: [
+        "proprietary/system_ext/framework/mediatek-telephony-base.jar",
+    ],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "mediatek-telephony-common",
+    owner: "xiaomi",
+    jars: [
+        "proprietary/system_ext/framework/mediatek-telephony-common.jar",
+    ],
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "libTrueSight.so",
+    owner: "xiaomi",
+    src: "proprietary/vendor/etc/camera/beauty/libTrueSight.so",
+    filename_from_src: true,
+    sub_dir: "camera/beauty",
+    soc_specific: true,
+}
+
+prebuilt_etc {
+    name: "libwa_widelens_undistort.so",
+    owner: "xiaomi",
+    src: "proprietary/vendor/etc/camera/ldc/libwa_widelens_undistort.so",
+    filename_from_src: true,
+    sub_dir: "camera/ldc",
+    soc_specific: true,
 }
 
 prebuilt_etc_xml {
@@ -33853,33 +33806,6 @@ cc_prebuilt_binary {
                 "libcutils",
                 "libcppbor_external",
                 "libcppcose_rkp",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "mifaced",
-    owner: "xiaomi",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/mifaced",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "libmiface",
                 "libc++",
                 "libc",
                 "libm",
@@ -34821,36 +34747,6 @@ cc_prebuilt_binary {
                 "vendor.xiaomi.hardware.mlipay-V1-ndk",
                 "libteecli",
                 "libmt_mitee",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    device_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "toucheventcheck",
-    owner: "xiaomi",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/odm/bin/toucheventcheck",
-            ],
-            shared_libs: [
-                "libutils",
-                "libhardware",
-                "liblog",
-                "libcutils",
-                "libbinder",
-                "libmisight",
                 "libc++",
                 "libc",
                 "libm",
@@ -37786,8 +37682,7 @@ install_symlink {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.bluetooth.audio-V1-ndk-vendor",
-    stem: "vendor.mediatek.hardware.bluetooth.audio-V1-ndk",
+    name: "libcamera2ndk_vendor-v34",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -37795,13 +37690,23 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so",
+                "proprietary/vendor/lib64/libcamera2ndk_vendor-v34.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
-                "android.hardware.common-V2-ndk",
-                "android.hardware.common.fmq-V1-ndk",
-                "android.hardware.audio.common-V2-ndk",
+                "libfmq",
+                "libhidlbase",
+                "libhardware",
+                "libnativewindow",
+                "liblog",
+                "libutils",
+                "libstagefright_foundation",
+                "libcutils",
+                "libcamera_metadata",
+                "libmediandk",
+                "android.frameworks.cameraservice.common-V1-ndk",
+                "android.frameworks.cameraservice.device-V1-ndk",
+                "android.frameworks.cameraservice.service-V1-ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -37811,5 +37716,74 @@ cc_prebuilt_library_shared {
     },
     compile_multilib: "64",
     prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libmiface",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libmiface.so",
+            ],
+            shared_libs: [
+                "libbase",
+                "libbinder_ndk",
+                "libcamera2ndk_vendor-v34",
+                "libcutils",
+                "libdmabufheap",
+                "libhardware",
+                "libhidlbase",
+                "libhidltransport",
+                "liblog",
+                "libmediandk",
+                "libnativewindow",
+                "libstagefright_foundation",
+                "libui",
+                "libutils",
+                "libutilscallstack",
+                "android.hardware.biometrics.common-V3-ndk",
+                "android.hardware.biometrics.face-V3-ndk",
+                "libteecli",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "mifaced",
+    owner: "xiaomi",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/hw/mifaced",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "libmiface",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    relative_install_path: "hw",
     soc_specific: true,
 }
